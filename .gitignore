@@ -1,0 +1,5 @@
+vendor/
+db.php
+smtp_config.php
+.env
+*.log
