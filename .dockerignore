@@ -1,0 +1,4 @@
+vendor/
+.git/
+smtp_config.php
+*.log

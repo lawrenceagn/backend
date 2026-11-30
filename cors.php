@@ -9,6 +9,8 @@ $allowedOrigins = [
 ];
 
 $origin = $_SERVER['HTTP_ORIGIN'] ?? '';
+$extra = array_filter(array_map('trim', explode(',', (string)getenv('ALLOWED_ORIGINS'))));
+$allowedOrigins = array_merge($allowedOrigins, $extra);
 
 if (in_array($origin, $allowedOrigins, true)) {
     header("Access-Control-Allow-Origin: $origin");
